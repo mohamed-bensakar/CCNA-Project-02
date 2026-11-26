@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 760" width="1300" height="760" font-family="Helvetica, Arial, sans-serif">
+<rect width="1300" height="760" fill="#ffffff"/>
+<rect x="20" y="150" width="880" height="590" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="38" y="180" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">HEADQUARTERS</text>
+<text x="38" y="200" font-size="13" fill="#374151" text-anchor="start">OSPF area 0 · VLANs 10 / 20 / 30</text>
+<rect x="940" y="150" width="340" height="590" rx="16" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="958" y="180" font-size="18" fill="#15803d" text-anchor="start" font-weight="bold">BRANCH</text>
+<text x="958" y="200" font-size="13" fill="#374151" text-anchor="start">OSPF area 0 · 172.16.1.0/24</text>
+<line x1="500" y1="60" x2="500" y2="260" stroke="#dc2626" stroke-width="3"/>
+<line x1="500" y1="260" x2="1110" y2="260" stroke="#dc2626" stroke-width="3"/>
+<line x1="500" y1="260" x2="190" y2="260" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="500" y1="260" x2="500" y2="410" stroke="#7e22ce" stroke-width="3.5"/>
+<line x1="500" y1="410" x2="180" y2="540" stroke="#7e22ce" stroke-width="3"/>
+<line x1="180" y1="540" x2="180" y2="665" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="500" y1="410" x2="500" y2="540" stroke="#7e22ce" stroke-width="3"/>
+<line x1="500" y1="540" x2="500" y2="665" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="500" y1="410" x2="780" y2="540" stroke="#7e22ce" stroke-width="3"/>
+<line x1="780" y1="540" x2="780" y2="665" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="1110" y1="260" x2="1110" y2="440" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="1110" y1="440" x2="1110" y2="600" stroke="#4b5563" stroke-width="2.5"/>
+<rect x="415.0" y="32" width="170" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="500" y="55" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">Cloud0</text>
+<text x="500" y="75" font-size="12" fill="#374151" text-anchor="middle">outside network</text>
+<circle cx="500" cy="260" r="32" fill="#1d4ed8"/>
+<path d="M506 266 L517 277 m-8 0 l8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M494 254 L483 243 m8 0 l-8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M506 254 L517 243 m-8 0 l8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M494 266 L483 277 m8 0 l-8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="548" y="296" font-size="15" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">R-HQ</text>
+<text x="548" y="314" font-size="12" fill="#1f2937" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">NAT · DHCP · ACL 110</text>
+<circle cx="1110" cy="260" r="32" fill="#1d4ed8"/>
+<path d="M1116 266 L1127 277 m-8 0 l8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M1104 254 L1093 243 m8 0 l-8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M1116 254 L1127 243 m-8 0 l8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M1104 266 L1093 277 m8 0 l-8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="1155" y="296" font-size="15" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">R-Branch</text>
+<text x="1155" y="314" font-size="12" fill="#1f2937" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">DHCP relay</text>
+<rect x="55.0" y="232" width="190" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="150" y="255" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">Server0  10.10.99.10</text>
+<text x="150" y="275" font-size="12" fill="#374151" text-anchor="middle">DNS · Web · FTP</text>
+<text x="512" y="125" font-size="13" fill="#b91c1c" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">203.0.113.0/24</text>
+<text x="512" y="143" font-size="11" fill="#1f2937" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">Se3/0 .1</text>
+<text x="770" y="240" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">192.168.1.0/30</text>
+<text x="770" y="282" font-size="11" fill="#1f2937" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">Se2/0 .1  —  Se2/0 .2</text>
+<text x="350" y="242" font-size="12" fill="#111827" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">10.10.99.0/24</text>
+<text x="350" y="282" font-size="11" fill="#1f2937" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">Fa1/0 .1</text>
+<text x="512" y="360" font-size="12" fill="#7e22ce" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">802.1Q trunk</text>
+<rect x="458" y="390" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M478 403 L522 403 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M522 417 L478 417 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="552" y="415" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">SW-CORE</text>
+<rect x="138" y="520" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M158 533 L202 533 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M202 547 L158 547 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="192" y="585" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">SW-IT</text>
+<rect x="75.0" y="637" width="210" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="180" y="660" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">VLAN 10 · IT</text>
+<text x="180" y="680" font-size="12" fill="#374151" text-anchor="middle">PC4, PC5 · 10.10.10.0/24</text>
+<rect x="458" y="520" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M478 533 L522 533 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M522 547 L478 547 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="512" y="585" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">SW-FIN</text>
+<rect x="395.0" y="637" width="210" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="500" y="660" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">VLAN 30 · Finance</text>
+<text x="500" y="680" font-size="12" fill="#374151" text-anchor="middle">PC2, PC3 · 10.10.30.0/24</text>
+<rect x="738" y="520" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M758 533 L802 533 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M802 547 L758 547 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="792" y="585" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">SW-SALES</text>
+<rect x="675.0" y="637" width="210" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="780" y="660" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">VLAN 20 · Sales</text>
+<text x="780" y="680" font-size="12" fill="#374151" text-anchor="middle">PC0, PC1 · 10.10.20.0/24</text>
+<rect x="1068" y="420" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M1088 433 L1132 433 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M1132 447 L1088 447 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="1122" y="485" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">SW-BRANCH</text>
+<text x="1122" y="352" font-size="11" fill="#1f2937" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">Fa0/0 .1</text>
+<rect x="1020.0" y="572" width="180" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1110" y="595" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">Branch users</text>
+<text x="1110" y="615" font-size="12" fill="#374151" text-anchor="middle">PC6, PC7 (DHCP)</text>
+</svg>
